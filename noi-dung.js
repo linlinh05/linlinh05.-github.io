@@ -1049,4 +1049,408 @@ B: 很好！我等你当医生。 | Hěn hǎo! Wǒ děng nǐ dāng yīshēng. | 
 ~ 很好！我等你当茶。 | Hěn hǎo! Wǒ děng nǐ dāng chá. | Hay quá! Mình đợi bạn làm trà. | Sau 当 là tên nghề.
 ~ 不好！你很矮。 | Bù hǎo! Nǐ hěn ǎi. | Không hay! Bạn thấp lắm. | Nói vậy bất lịch sự và không liên quan.
 ` },
+{ id: 'mua-ban', nguon: 'Bài 11 + 12', text: `
+BÀI: Mua bán, hỏi giá
+TỪ
+买 | mǎi | mua | 我买绿茶。 | Wǒ mǎi lǜchá. | Tôi mua trà xanh. | Động từ | mãi | 买 (mua) không có gì trên đầu. 卖 (bán) có thêm 十 ở trên: có hàng mới bán được.
+卖 | mài | bán | 他卖绿茶。 | Tā mài lǜchá. | Anh ấy bán trà xanh. | Động từ | mại | Mua là thanh 3 (mǎi), bán là thanh 4 (mài).
+钱 | qián | tiền | 一共多少钱？ | Yígòng duōshǎo qián? | Tổng cộng bao nhiêu tiền? | Danh từ | tiền | Tiền xưa đúc bằng kim loại nên có bộ 钅 (Kim).
+块 | kuài | đồng (đơn vị tiền) | 二十块钱 | èrshí kuài qián | hai mươi đồng | Lượng từ | khối | Có bộ 土 (Thổ), bên phải 夬 gợi âm kuai.
+一共 | yígòng | tổng cộng | 一共四块五。 | Yígòng sì kuài wǔ. | Tổng cộng bốn đồng rưỡi. | Phó từ | nhất cộng | 共 là thanh 4 nên 一 đọc thành yí.
+多少 | duōshǎo | bao nhiêu (trên 10) | 你有多少钱？ | Nǐ yǒu duōshǎo qián? | Bạn có bao nhiêu tiền? | Đại từ | đa thiểu | 多 “nhiều” + 少 “ít” thành “bao nhiêu”.
+要 | yào | muốn, cần, phải | 你要买什么？ | Nǐ yào mǎi shénme? | Bạn muốn mua gì? | Động từ | yếu | Không cần nữa là 不要了.
+还 | hái | vẫn, còn | 你还买别的吗？ | Nǐ hái mǎi bié de ma? | Bạn còn mua gì khác không? | Phó từ | hoàn | Không (不) bước đi (辶) nữa: vẫn còn ở đó.
+再 | zài | lại, nữa | 我再要一个面包。 | Wǒ zài yào yí ge miànbāo. | Tôi muốn thêm một cái bánh mì. | Phó từ | tái | Đọc giống 在. 再 + động từ là “lại”, 在 + địa điểm là “ở”.
+别的 | bié de | cái khác | 你还要别的吗？ | Nǐ hái yào bié de ma? | Bạn còn muốn gì khác không? | Đại từ | biệt đích | Dùng dao (刂) tách ra thành cái khác.
+两 | liǎng | hai (chỉ số lượng) | 两瓶水 | liǎng píng shuǐ | hai chai nước | Số từ | lưỡng | Hai người (人人) đứng trong một khung: 两.
+百 | bǎi | trăm | 两百块钱 | liǎng bǎi kuài qián | hai trăm đồng | Số từ | bách | Trước 百 dùng 二 hay 两 đều được. 一 (Nhất) nằm trên 白 (Bạch).
+个 | gè | cái, người, quả (lượng từ chung) | 四个面包 | sì ge miànbāo | bốn cái bánh mì | Lượng từ | cá | Lượng từ thông dụng nhất. Trong câu thường đọc nhẹ: ge.
+面包 | miànbāo | bánh mì | 面包多少钱一个？ | Miànbāo duōshǎo qián yí ge? | Bánh mì bao nhiêu tiền một cái? | Danh từ | diện bao | 面 “bột mì” + 包 “gói, bọc”.
+瓶 | píng | chai | 我要一瓶水。 | Wǒ yào yì píng shuǐ. | Tôi muốn một chai nước. | Lượng từ | bình | 并 gợi âm bing + 瓦 (Ngõa, đồ gốm).
+水 | shuǐ | nước | 我喝三瓶水。 | Wǒ hē sān píng shuǐ. | Tôi uống ba chai nước. | Danh từ | thủy | Đứng bên trái chữ khác thì viết thành 氵.
+欢迎光临 | huānyíng guānglín | chào mừng quý khách | 欢迎光临！你要买什么？ | Huānyíng guānglín! Nǐ yào mǎi shénme? | Chào mừng quý khách! Bạn muốn mua gì? | Câu chào | hoan nghênh quang lâm | Câu người bán hàng nói khi khách vào cửa hàng.
+NGỮ PHÁP
+* Hỏi giá tiền | Đồ vật + 多少钱 + 一 + lượng từ? | Hỏi một cái, một chai, một cân giá bao nhiêu. Hỏi cả đơn hàng thì nói 一共多少钱.
+= 面包 多少 钱 一 个 ？ | Miànbāo duōshǎo qián yí ge? | Bánh mì bao nhiêu tiền một cái?
+= 一共 多少 钱 ？ | Yígòng duōshǎo qián? | Tổng cộng bao nhiêu tiền?
+= 不是 十 块 五 ， 是 四 块 五 。 | Bú shì shí kuài wǔ, shì sì kuài wǔ. | Không phải mười đồng rưỡi, là bốn đồng rưỡi.
+> 绿茶 多少 钱 一 瓶 ？ | Lǜchá duōshǎo qián yì píng? | Trà xanh bao nhiêu tiền một chai?
+> 一共 四 块 五 。 | Yígòng sì kuài wǔ. | Tổng cộng bốn đồng rưỡi.
+* Vẫn, còn với 还 | Chủ ngữ + 还 + động từ / tính từ | 还 đứng trước động từ hoặc tính từ, nghĩa là vẫn, còn.
+= 你 还 买 别的 吗 ？ | Nǐ hái mǎi bié de ma? | Bạn còn mua gì khác không?
+= 你 工作 还 好 吗 ？ | Nǐ gōngzuò hái hǎo ma? | Công việc của bạn vẫn ổn chứ?
+> 我 还 买 两 个 面包 。 | Wǒ hái mǎi liǎng ge miànbāo. | Tôi còn mua hai cái bánh mì.
+> 你 还 要 别的 吗 ？ | Nǐ hái yào bié de ma? | Bạn còn muốn gì khác không?
+* Lại, thêm nữa với 再 | Chủ ngữ + 再 + động từ | Làm lại một việc hoặc thêm một phần nữa. Đừng nhầm với 在 (ở), hai chữ đọc giống nhau.
+= 明天 我 再 来 。 | Míngtiān wǒ zài lái. | Ngày mai tôi lại đến.
+= 我 再 要 一 个 面包 。 | Wǒ zài yào yí ge miànbāo. | Tôi muốn thêm một cái bánh mì.
+> 我 再 买 一 瓶 水 。 | Wǒ zài mǎi yì píng shuǐ. | Tôi mua thêm một chai nước.
+> 你 再 卖 茶 吗 ？ | Nǐ zài mài chá ma? | Bạn lại bán trà à?
+* Phân biệt 二 và 两 | 两 + lượng từ + danh từ | Đếm đồ vật, đếm người và trước 千, 万, 亿 dùng 两. Số thứ tự, 二十, phần trăm, số lẻ dùng 二. Trước 百 và 米 dùng chữ nào cũng được.
+= 两 个 人 | liǎng ge rén | hai người
+= 两 千 块 钱 | liǎng qiān kuài qián | hai nghìn đồng
+= 百分之 二 | bǎi fēn zhī èr | hai phần trăm
+> 我 要 两 瓶 水 。 | Wǒ yào liǎng píng shuǐ. | Tôi muốn hai chai nước.
+> 面包 二十 块 钱 。 | Miànbāo èrshí kuài qián. | Bánh mì hai mươi đồng.
+HỘI THOẠI
+# Mua nước và bánh mì | Bạn vào cửa hàng nhỏ mua nước và bánh mì. | Khách | Người bán
+A: 你好，我要一瓶水。 | Nǐ hǎo, wǒ yào yì píng shuǐ. | Xin chào, tôi muốn một chai nước.
+~ 你好，我要一水。 | Nǐ hǎo, wǒ yào yì shuǐ. | (câu thiếu từ) | Giữa số và danh từ phải có lượng từ: 一瓶水.
+~ 你好，我卖一瓶水。 | Nǐ hǎo, wǒ mài yì píng shuǐ. | Xin chào, tôi bán một chai nước. | Bạn là khách nên phải muốn mua, không phải bán.
+B: 一块五。 | Yí kuài wǔ. | Một đồng rưỡi.
+~ 一岁五。 | Yí suì wǔ. | (câu sai) | 岁 là tuổi. Nói tiền thì dùng 块.
+~ 五个人。 | Wǔ ge rén. | Năm người. | Khách đang mua nước, cần biết giá tiền.
+A: 面包多少钱一个？ | Miànbāo duōshǎo qián yí ge? | Bánh mì bao nhiêu tiền một cái?
+~ 面包多少岁一个？ | Miànbāo duōshǎo suì yí ge? | (câu sai) | 多少岁 hỏi tuổi. Hỏi giá là 多少钱.
+~ 面包一个钱多少？ | Miànbāo yí ge qián duōshǎo? | (câu sai thứ tự) | Đúng là 面包多少钱一个.
+B: 三块。你还要别的吗？ | Sān kuài. Nǐ hái yào bié de ma? | Ba đồng. Bạn còn muốn gì khác không?
+~ 三块。你要还别的吗？ | Sān kuài. Nǐ yào hái bié de ma? | (câu sai thứ tự) | 还 đứng trước động từ: 还要.
+~ 三瓶。你还要别的吗？ | Sān píng. Nǐ hái yào bié de ma? | Ba chai. Bạn còn muốn gì khác không? | Khách hỏi giá nên phải trả lời bằng 块.
+A: 不要了。一共多少钱？ | Bú yào le. Yígòng duōshǎo qián? | Không cần nữa. Tổng cộng bao nhiêu tiền?
+~ 不要了。一共多少人？ | Bú yào le. Yígòng duōshǎo rén? | Không cần nữa. Tổng cộng bao nhiêu người? | Bạn cần hỏi tiền (钱).
+~ 不是了。一共多少钱？ | Bú shì le. Yígòng duōshǎo qián? | (câu sai) | Không cần nữa là 不要了.
+B: 一共四块五。 | Yígòng sì kuài wǔ. | Tổng cộng bốn đồng rưỡi.
+~ 一共十块五。 | Yígòng shí kuài wǔ. | Tổng cộng mười đồng rưỡi. | Một đồng rưỡi cộng ba đồng là bốn đồng rưỡi. Chú ý 四 (sì) và 十 (shí).
+~ 一瓶四块五。 | Yì píng sì kuài wǔ. | Một chai bốn đồng rưỡi. | Khách hỏi tổng cộng nên dùng 一共.
+# Mua thêm bánh | Khách quay lại vì bánh mì ngon quá. | Người bán | Khách quen
+A: 欢迎光临！你要买什么？ | Huānyíng guānglín! Nǐ yào mǎi shénme? | Chào mừng quý khách! Bạn muốn mua gì?
+~ 欢迎光临！你要卖什么？ | Huānyíng guānglín! Nǐ yào mài shénme? | Chào mừng quý khách! Bạn muốn bán gì? | Khách đến mua (买, thanh 3), không phải bán (卖, thanh 4).
+~ 再见！你要买什么？ | Zàijiàn! Nǐ yào mǎi shénme? | Tạm biệt! Bạn muốn mua gì? | Khách vừa vào thì chào 欢迎光临.
+B: 我再要两个面包。 | Wǒ zài yào liǎng ge miànbāo. | Tôi muốn thêm hai cái bánh mì.
+~ 我再要二个面包。 | Wǒ zài yào èr ge miànbāo. | (câu sai) | Trước lượng từ dùng 两, không dùng 二.
+~ 我要再两个面包。 | Wǒ yào zài liǎng ge miànbāo. | (câu sai thứ tự) | 再 đứng trước động từ: 再要.
+A: 面包好吃吗？ | Miànbāo hǎochī ma? | Bánh mì có ngon không?
+~ 面包好喝吗？ | Miànbāo hǎohē ma? | Bánh mì uống ngon không? | Đồ ăn ngon là 好吃.
+~ 面包很忙吗？ | Miànbāo hěn máng ma? | Bánh mì bận lắm à? | 忙 là bận, chỉ nói về người.
+B: 很好吃，也很便宜。 | Hěn hǎochī, yě hěn piányi. | Rất ngon, lại còn rẻ.
+~ 很好吃，也便宜很。 | Hěn hǎochī, yě piányi hěn. | (câu sai thứ tự) | 很 đứng trước tính từ.
+~ 很好吃，也很年轻。 | Hěn hǎochī, yě hěn niánqīng. | Rất ngon, lại còn trẻ. | 年轻 dùng cho người.
+A: 谢谢！一共六块。 | Xièxie! Yígòng liù kuài. | Cảm ơn! Tổng cộng sáu đồng.
+~ 谢谢！一共六岁。 | Xièxie! Yígòng liù suì. | (câu sai) | 岁 là tuổi, tiền dùng 块.
+~ 谢谢！一共六个人。 | Xièxie! Yígòng liù ge rén. | Cảm ơn! Tổng cộng sáu người. | Người bán đang tính tiền.
+B: 好，明天我再来。 | Hǎo, míngtiān wǒ zài lái. | Được, ngày mai tôi lại đến.
+~ 好，明天我来再。 | Hǎo, míngtiān wǒ lái zài. | (câu sai thứ tự) | 再 đứng trước động từ 来.
+~ 好，去年我再来。 | Hǎo, qùnián wǒ zài lái. | (câu sai) | 去年 là năm ngoái, việc sắp tới thì nói 明天.
+# Nghe nhầm giá | Khách nghe nhầm số tiền, người bán nói lại. | Khách | Người bán
+A: 两瓶绿茶多少钱？ | Liǎng píng lǜchá duōshǎo qián? | Hai chai trà xanh bao nhiêu tiền?
+~ 二瓶绿茶多少钱？ | Èr píng lǜchá duōshǎo qián? | (câu sai) | Trước lượng từ dùng 两.
+~ 两绿茶瓶多少钱？ | Liǎng lǜchá píng duōshǎo qián? | (câu sai thứ tự) | Số + lượng từ + danh từ: 两瓶绿茶.
+B: 一共四块。 | Yígòng sì kuài. | Tổng cộng bốn đồng.
+~ 一共很贵吗？ | Yígòng hěn guì ma? | (câu sai) | Khách hỏi giá thì phải nói số tiền.
+~ 四块一共。 | Sì kuài yígòng. | (câu sai thứ tự) | 一共 đứng trước số tiền.
+A: 十块？很贵！ | Shí kuài? Hěn guì! | Mười đồng? Đắt quá!
+~ 十块？很高！ | Shí kuài? Hěn gāo! | Mười đồng? Cao quá! | Đắt là 贵, 高 là cao.
+~ 十个？很贵！ | Shí ge? Hěn guì! | Mười cái? Đắt quá! | Nói tiền thì dùng 块.
+B: 不是十块，是四块。 | Bú shì shí kuài, shì sì kuài. | Không phải mười đồng, là bốn đồng.
+~ 不是四块，是十块。 | Bú shì sì kuài, shì shí kuài. | Không phải bốn đồng, là mười đồng. | Giá đúng là bốn đồng, bạn nói ngược rồi.
+~ 不要十块，是四块。 | Bú yào shí kuài, shì sì kuài. | (câu sai) | “Không phải” là 不是.
+A: 对不起！我还要一个面包。 | Duìbuqǐ! Wǒ hái yào yí ge miànbāo. | Xin lỗi! Tôi còn muốn một cái bánh mì.
+~ 没关系！我还要一个面包。 | Méi guānxi! Wǒ hái yào yí ge miànbāo. | Không sao! Tôi còn muốn một cái bánh mì. | Bạn nghe nhầm nên phải xin lỗi.
+~ 对不起！我要还一个面包。 | Duìbuqǐ! Wǒ yào hái yí ge miànbāo. | (câu sai thứ tự) | 还 đứng trước động từ 要.
+B: 没关系！面包三块。 | Méi guānxi! Miànbāo sān kuài. | Không sao! Bánh mì ba đồng.
+~ 不客气！面包三块。 | Bú kèqi! Miànbāo sān kuài. | Đừng khách sáo! Bánh mì ba đồng. | Đáp lại 对不起 thì nói 没关系.
+~ 没关系！面包三瓶。 | Méi guānxi! Miànbāo sān píng. | Không sao! Bánh mì ba chai. | Nói giá thì dùng 块.
+` },
+{ id: 'do-an-uong', nguon: 'Bài 11 + 12', text: `
+BÀI: Đồ ăn, đồ uống và lượng từ
+TỪ
+碗 | wǎn | bát | 他吃两碗饭。 | Tā chī liǎng wǎn fàn. | Anh ấy ăn hai bát cơm. | Lượng từ | oản | 石 (Thạch, đá) + 宛 gợi âm wan.
+饭 | fàn | cơm | 我吃一碗饭。 | Wǒ chī yì wǎn fàn. | Tôi ăn một bát cơm. | Danh từ | phạn | Có bộ 饣 (Thực, ăn).
+斤 | jīn | cân Trung Quốc (nửa ki-lô) | 三斤水果 | sān jīn shuǐguǒ | ba cân Trung Quốc hoa quả (1,5 kg) | Lượng từ | cân | 1 斤 chỉ bằng 0,5 kg, đừng nhầm với cân Việt Nam.
+公斤 | gōngjīn | ki-lô-gam | 我要一公斤苹果。 | Wǒ yào yì gōngjīn píngguǒ. | Tôi muốn một ki-lô táo. | Lượng từ | công cân | 1 公斤 = 2 斤.
+水果 | shuǐguǒ | hoa quả | 我给妈妈买水果。 | Wǒ gěi māma mǎi shuǐguǒ. | Tôi mua hoa quả cho mẹ. | Danh từ | thủy quả | Quả mọc trên cây (木), nhiều nước (水).
+苹果 | píngguǒ | quả táo | 她有三个苹果。 | Tā yǒu sān ge píngguǒ. | Cô ấy có ba quả táo. | Danh từ | bình quả | 苹 = 艹 (Thảo) + 平 gợi âm ping.
+种 | zhǒng | loại | 我们吃五种菜。 | Wǒmen chī wǔ zhǒng cài. | Chúng tôi ăn năm loại món. | Lượng từ | chủng | 禾 (Hòa, cây lúa) + 中 gợi âm zhong.
+菜 | cài | món ăn, rau | 这种菜好吃吗？ | Zhè zhǒng cài hǎochī ma? | Món này có ngon không? | Danh từ | thái | Hái rau cỏ (艹) về nấu món ăn.
+饮料 | yǐnliào | đồ uống | 你喝什么饮料？ | Nǐ hē shénme yǐnliào? | Bạn uống đồ uống gì? | Danh từ | ẩm liệu | 饮 có bộ 饣 (Thực, ăn uống).
+绿茶 | lǜchá | trà xanh | 绿茶挺好喝的。 | Lǜchá tǐng hǎohē de. | Trà xanh khá ngon. | Danh từ | lục trà | 绿 “xanh lá” + 茶 “trà”.
+咖啡 | kāfēi | cà phê | 我想喝咖啡。 | Wǒ xiǎng hē kāfēi. | Tôi muốn uống cà phê. | Danh từ | ca phê | Hai chữ đều có 口, 加 và 非 gợi âm.
+奶茶 | nǎichá | trà sữa | 我要一瓶奶茶。 | Wǒ yào yì píng nǎichá. | Tôi muốn một chai trà sữa. | Danh từ | nãi trà | 奶 “sữa” + 茶 “trà”.
+牛奶 | niúnǎi | sữa bò | 孩子喝牛奶。 | Háizi hē niúnǎi. | Đứa trẻ uống sữa bò. | Danh từ | ngưu nãi | 牛 “con bò” + 奶 “sữa”.
+酒 | jiǔ | rượu | 他喝酒了。 | Tā hē jiǔ le. | Anh ấy uống rượu rồi. | Danh từ | tửu | 氵 (nước) + 酉 (bình rượu).
+啤酒 | píjiǔ | bia | 他喝了五瓶啤酒。 | Tā hē le wǔ píng píjiǔ. | Anh ấy đã uống năm chai bia. | Danh từ | tỳ tửu | 啤 phiên âm chữ “beer” + 酒.
+有 | yǒu | có | 你有几个哥哥？ | Nǐ yǒu jǐ ge gēge? | Bạn có mấy anh trai? | Động từ | hữu | Phủ định của 有 là 没有, không nói 不有.
+喜欢 | xǐhuan | thích | 我喜欢喝奶茶。 | Wǒ xǐhuan hē nǎichá. | Tôi thích uống trà sữa. | Động từ | hỉ hoan | 欢 cũng là chữ trong 欢迎 (hoan nghênh).
+NGỮ PHÁP
+* Cách dùng lượng từ | Số từ + lượng từ + danh từ | Giữa số và danh từ luôn có lượng từ. 碗 cho bát, 瓶 cho chai, 斤 cho cân nặng, 种 cho loại, 个 dùng chung.
+= 一 碗 饭 | yì wǎn fàn | một bát cơm
+= 三 斤 水果 | sān jīn shuǐguǒ | ba cân Trung Quốc hoa quả (1,5 kg)
+= 五 种 菜 | wǔ zhǒng cài | năm món ăn
+> 他 吃 两 碗 饭 。 | Tā chī liǎng wǎn fàn. | Anh ấy ăn hai bát cơm.
+> 我 买 三 斤 水果 。 | Wǒ mǎi sān jīn shuǐguǒ. | Tôi mua ba cân Trung Quốc hoa quả.
+> 她 有 三 个 苹果 。 | Tā yǒu sān ge píngguǒ. | Cô ấy có ba quả táo.
+* Hỏi số lượng với 几 và 多少 | 几 + lượng từ + danh từ / 多少 + (lượng từ) + danh từ | 几 hỏi số dưới 10, bắt buộc có lượng từ. 多少 hỏi số lớn, có thể bỏ lượng từ.
+= 你 有 几 个 哥哥 ？ | Nǐ yǒu jǐ ge gēge? | Bạn có mấy anh trai?
+= 你 要 多少 面包 ？ | Nǐ yào duōshǎo miànbāo? | Bạn muốn bao nhiêu bánh mì?
+= 他 认识 多少 中国 朋友 ？ | Tā rènshi duōshǎo Zhōngguó péngyou? | Anh ấy quen bao nhiêu bạn Trung Quốc?
+> 你们 吃 几 种 菜 ？ | Nǐmen chī jǐ zhǒng cài? | Các bạn ăn mấy món?
+> 你 喝 几 瓶 水 ？ | Nǐ hē jǐ píng shuǐ? | Bạn uống mấy chai nước?
+> 你 有 多少 钱 ？ | Nǐ yǒu duōshǎo qián? | Bạn có bao nhiêu tiền?
+* Thích gì, thích làm gì | Chủ ngữ + 喜欢 + danh từ / động từ | Muốn nói rất thích thì thêm 很 trước 喜欢. Không thích là 不喜欢.
+= 我 很 喜欢 奶茶 。 | Wǒ hěn xǐhuan nǎichá. | Tôi rất thích trà sữa.
+= 他 不 喜欢 喝 酒 。 | Tā bù xǐhuan hē jiǔ. | Anh ấy không thích uống rượu.
+> 我 喜欢 喝 咖啡 。 | Wǒ xǐhuan hē kāfēi. | Tôi thích uống cà phê.
+> 她 很 喜欢 吃 水果 。 | Tā hěn xǐhuan chī shuǐguǒ. | Cô ấy rất thích ăn hoa quả.
+HỘI THOẠI
+# Gọi món trong quán | Khách vào quán ăn cơm, nhân viên hỏi món. | Nhân viên | Khách
+A: 你们要几种菜？ | Nǐmen yào jǐ zhǒng cài? | Các bạn muốn mấy món?
+~ 你们要几菜？ | Nǐmen yào jǐ cài? | (câu thiếu từ) | Sau 几 phải có lượng từ: 几种菜.
+~ 你们要几岁菜？ | Nǐmen yào jǐ suì cài? | (câu sai) | 岁 là tuổi, đếm món dùng 种.
+B: 三种菜，两碗饭。 | Sān zhǒng cài, liǎng wǎn fàn. | Ba món, hai bát cơm.
+~ 三种菜，二碗饭。 | Sān zhǒng cài, èr wǎn fàn. | (câu sai) | Trước lượng từ dùng 两.
+~ 三种菜，两瓶饭。 | Sān zhǒng cài, liǎng píng fàn. | Ba món, hai chai cơm. | Cơm đếm bằng bát: 碗.
+A: 你们喝什么饮料？ | Nǐmen hē shénme yǐnliào? | Các bạn uống đồ uống gì?
+~ 你们吃什么饮料？ | Nǐmen chī shénme yǐnliào? | Các bạn ăn đồ uống gì? | Đồ uống thì dùng 喝.
+~ 你们什么喝饮料？ | Nǐmen shénme hē yǐnliào? | (câu sai thứ tự) | 什么 đứng ngay trước 饮料.
+B: 有啤酒吗？ | Yǒu píjiǔ ma? | Có bia không?
+~ 是啤酒吗？ | Shì píjiǔ ma? | Là bia à? | Hỏi có bán không thì dùng 有.
+~ 有啤酒什么？ | Yǒu píjiǔ shénme? | (câu sai) | Câu hỏi có hay không thì cuối câu dùng 吗.
+A: 有，你要几瓶？ | Yǒu, nǐ yào jǐ píng? | Có, bạn muốn mấy chai?
+~ 有，你要几碗？ | Yǒu, nǐ yào jǐ wǎn? | Có, bạn muốn mấy bát? | Bia đếm bằng chai: 瓶.
+~ 有，你要瓶几？ | Yǒu, nǐ yào píng jǐ? | (câu sai thứ tự) | 几 đứng trước lượng từ.
+B: 两瓶，谢谢！ | Liǎng píng, xièxie! | Hai chai, cảm ơn!
+~ 二瓶，谢谢！ | Èr píng, xièxie! | (câu sai) | Trước lượng từ dùng 两.
+~ 两岁，谢谢！ | Liǎng suì, xièxie! | Hai tuổi, cảm ơn! | Người ta hỏi mấy chai.
+# Mua hoa quả | Bạn ra chợ mua táo cho mẹ. | Khách | Người bán hoa quả
+A: 苹果多少钱一斤？ | Píngguǒ duōshǎo qián yì jīn? | Táo bao nhiêu tiền một cân (nửa ki-lô)?
+~ 苹果多少钱一瓶？ | Píngguǒ duōshǎo qián yì píng? | Táo bao nhiêu tiền một chai? | Táo bán theo cân: 斤.
+~ 苹果多少一斤钱？ | Píngguǒ duōshǎo yì jīn qián? | (câu sai thứ tự) | Đúng là 多少钱一斤.
+B: 五块钱一斤。 | Wǔ kuài qián yì jīn. | Năm đồng một cân.
+~ 五个钱一斤。 | Wǔ ge qián yì jīn. | (câu sai) | Tiền dùng lượng từ 块.
+~ 一斤五岁。 | Yì jīn wǔ suì. | (câu sai) | 岁 là tuổi.
+A: 我要一公斤，好吃吗？ | Wǒ yào yì gōngjīn, hǎochī ma? | Tôi muốn một ki-lô, có ngon không?
+~ 我要一公斤，好喝吗？ | Wǒ yào yì gōngjīn, hǎohē ma? | Tôi muốn một ki-lô, uống ngon không? | Táo để ăn nên hỏi 好吃.
+~ 我要公斤一，好吃吗？ | Wǒ yào gōngjīn yī, hǎochī ma? | (câu sai thứ tự) | Số đứng trước lượng từ: 一公斤.
+B: 很好吃！我女儿很喜欢。 | Hěn hǎochī! Wǒ nǚ'ér hěn xǐhuan. | Rất ngon! Con gái tôi rất thích.
+~ 很好吃！我女儿喜欢很。 | Hěn hǎochī! Wǒ nǚ'ér xǐhuan hěn. | (câu sai thứ tự) | 很 đứng trước 喜欢.
+~ 很好吃！我女儿很便宜。 | Hěn hǎochī! Wǒ nǚ'ér hěn piányi. | Rất ngon! Con gái tôi rất rẻ. | 便宜 là rẻ, nói về đồ vật. Thích là 喜欢.
+A: 好，一共多少钱？ | Hǎo, yígòng duōshǎo qián? | Được, tổng cộng bao nhiêu tiền?
+~ 好，一共几岁？ | Hǎo, yígòng jǐ suì? | (câu sai) | 几岁 để hỏi tuổi.
+~ 好，多少一共钱？ | Hǎo, duōshǎo yígòng qián? | (câu sai thứ tự) | 一共 đứng trước 多少钱.
+B: 一共十块钱。 | Yígòng shí kuài qián. | Tổng cộng mười đồng.
+~ 一共五块钱。 | Yígòng wǔ kuài qián. | Tổng cộng năm đồng. | Một ki-lô là hai 斤, nên là mười đồng.
+~ 一共十斤。 | Yígòng shí jīn. | Tổng cộng mười cân. | Khách hỏi tiền, không hỏi cân nặng.
+# Bạn thích uống gì | Hai bạn rủ nhau đi uống nước. | Vương Hoa | Kim Tinh
+A: 你喜欢喝咖啡吗？ | Nǐ xǐhuan hē kāfēi ma? | Bạn có thích uống cà phê không?
+~ 你喜欢吃咖啡吗？ | Nǐ xǐhuan chī kāfēi ma? | Bạn có thích ăn cà phê không? | Cà phê thì uống: 喝.
+~ 你喝喜欢咖啡吗？ | Nǐ hē xǐhuan kāfēi ma? | (câu sai thứ tự) | 喜欢 đứng trước động từ.
+B: 我不喜欢，我喜欢奶茶。 | Wǒ bù xǐhuan, wǒ xǐhuan nǎichá. | Mình không thích, mình thích trà sữa.
+~ 我喜欢不，我喜欢奶茶。 | Wǒ xǐhuan bù, wǒ xǐhuan nǎichá. | (câu sai thứ tự) | 不 đứng trước 喜欢.
+~ 我不认识，我喜欢奶茶。 | Wǒ bú rènshi, wǒ xǐhuan nǎichá. | Mình không quen, mình thích trà sữa. | Bạn được hỏi có thích không.
+A: 我也喜欢奶茶！我们去喝，好吗？ | Wǒ yě xǐhuan nǎichá! Wǒmen qù hē, hǎo ma? | Mình cũng thích trà sữa! Mình đi uống nhé?
+~ 我喜欢也奶茶！我们去喝，好吗？ | Wǒ xǐhuan yě nǎichá! Wǒmen qù hē, hǎo ma? | (câu sai thứ tự) | 也 đứng trước 喜欢.
+~ 我也喜欢奶茶！我们去吃，好吗？ | Wǒ yě xǐhuan nǎichá! Wǒmen qù chī, hǎo ma? | Mình cũng thích trà sữa! Mình đi ăn nhé? | Trà sữa thì uống: 喝.
+B: 好！你有钱吗？ | Hǎo! Nǐ yǒu qián ma? | Được! Bạn có tiền không?
+~ 好！你是钱吗？ | Hǎo! Nǐ shì qián ma? | Được! Bạn là tiền à? | Có là 有.
+~ 好！你钱有吗？ | Hǎo! Nǐ qián yǒu ma? | (câu sai thứ tự) | 有 đứng trước 钱.
+A: 我有五十块钱。 | Wǒ yǒu wǔshí kuài qián. | Mình có năm mươi đồng.
+~ 我有五十岁钱。 | Wǒ yǒu wǔshí suì qián. | (câu sai) | Tiền dùng lượng từ 块.
+~ 我不有五十块钱。 | Wǒ bù yǒu wǔshí kuài qián. | (câu sai) | Phủ định của 有 là 没有, không phải 不有.
+B: 太好了！走吧！ | Tài hǎo le! Zǒu ba! | Tuyệt quá! Đi thôi!
+~ 太好了！走吗吧！ | Tài hǎo le! Zǒu ma ba! | (câu sai) | Rủ nhau thì chỉ dùng 吧.
+~ 太贵了！走吧！ | Tài guì le! Zǒu ba! | Đắt quá! Đi thôi! | Bạn kia có đủ tiền, nên phải vui: 太好了.
+` },
+{ id: 'do-dung', nguon: 'Bài 11 + 12', text: `
+BÀI: Quần áo, đồ dùng, tặng quà
+TỪ
+东西 | dōngxi | đồ đạc, thứ | 这个东西很贵。 | Zhè ge dōngxi hěn guì. | Thứ này rất đắt. | Danh từ | đông tây | 西 đọc nhẹ thì là đồ đạc. Đọc rõ dōng xī thì là hướng đông và tây.
+件 | jiàn | cái, chiếc (dùng cho áo) | 一件衬衫 | yí jiàn chènshān | một chiếc áo sơ mi | Lượng từ | kiện | 亻 (Nhân) + 牛 (Ngưu, con bò).
+衬衫 | chènshān | áo sơ mi | 我买了一件衬衫。 | Wǒ mǎi le yí jiàn chènshān. | Tôi đã mua một chiếc áo sơ mi. | Danh từ | sấn sam | Cả hai chữ đều có bộ 衤 (Y, quần áo).
+条 | tiáo | cái, chiếc (dùng cho thứ dài) | 一条裤子 | yì tiáo kùzi | một chiếc quần | Lượng từ | điều | Dùng cho thứ dài: quần, con cá, con đường.
+裤子 | kùzi | quần | 这条裤子很便宜。 | Zhè tiáo kùzi hěn piányi. | Chiếc quần này rất rẻ. | Danh từ | khố tử | 衤 (Y, quần áo) + 库 gợi âm ku.
+给 | gěi | đưa, cho | 妈妈给我钱。 | Māma gěi wǒ qián. | Mẹ cho tôi tiền. | Động từ, giới từ | cấp | 纟 (Mịch, sợi tơ) + 合.
+和 | hé | và | 我和你都是学生。 | Wǒ hé nǐ dōu shì xuésheng. | Tôi và bạn đều là học sinh. | Liên từ | hòa | Khác thanh với 喝 (hē, uống).
+桌子 | zhuōzi | cái bàn | 桌子上有一本书。 | Zhuōzi shàng yǒu yì běn shū. | Trên bàn có một quyển sách. | Danh từ | trác tử | Có 木 (Mộc) ở dưới vì bàn làm bằng gỗ.
+椅子 | yǐzi | cái ghế | 请坐这个椅子。 | Qǐng zuò zhè ge yǐzi. | Mời ngồi cái ghế này. | Danh từ | ỷ tử | Có 木 (Mộc) bên trái vì ghế làm bằng gỗ.
+书 | shū | sách | 我要买中文书。 | Wǒ yào mǎi Zhōngwén shū. | Tôi muốn mua sách tiếng Trung. | Danh từ | thư | Lượng từ của sách là 本.
+笔 | bǐ | bút | 你有笔吗？ | Nǐ yǒu bǐ ma? | Bạn có bút không? | Danh từ | bút | ⺮ (tre) + 毛 (lông): bút lông cán tre.
+支 | zhī | cái, chiếc (dùng cho bút) | 十支笔 | shí zhī bǐ | mười cái bút | Lượng từ | chi | Dùng cho vật dài và cứng như bút.
+笔记本 | bǐjìběn | sổ ghi chép | 我还买笔记本。 | Wǒ hái mǎi bǐjìběn. | Tôi còn mua sổ ghi chép. | Danh từ | bút ký bản | 笔 “bút” + 记 “ghi” + 本 “quyển”.
+电脑 | diànnǎo | máy tính | 这台电脑很贵。 | Zhè tái diànnǎo hěn guì. | Chiếc máy tính này rất đắt. | Danh từ | điện não | 电 “điện” + 脑 “não”: bộ não chạy điện.
+台 | tái | chiếc (dùng cho máy móc) | 一台电脑 | yì tái diànnǎo | một chiếc máy tính | Lượng từ | đài | 厶 (Tư) + 口 (Khẩu).
+电子 | diànzǐ | điện tử | 电子词典 | diànzǐ cídiǎn | từ điển điện tử, kim từ điển | Danh từ | điện tử | 子 ở đây đọc rõ thanh 3, không đọc nhẹ như 桌子.
+词典 | cídiǎn | từ điển | 我想买电子词典。 | Wǒ xiǎng mǎi diànzǐ cídiǎn. | Tôi muốn mua kim từ điển. | Danh từ | từ điển | 词 “từ” có bộ 讠 (Ngôn, lời nói).
+部 | bù | bộ, chiếc (dùng cho từ điển, điện thoại) | 一部电子词典 | yí bù diànzǐ cídiǎn | một chiếc kim từ điển | Lượng từ | bộ | Bên phải là 阝 (Ấp).
+吧 | ba | nhé, thôi, đi (cuối câu) | 我们走吧！ | Wǒmen zǒu ba! | Chúng ta đi thôi! | Trợ từ | ba | 口 (Khẩu) + 巴 gợi âm ba. Khác 吗 là để hỏi.
+NGỮ PHÁP
+* Cho ai cái gì | A + 给 + B + đồ vật | 给 làm động từ chính, nghĩa là đưa, cho.
+= 妈妈 给 我 钱 。 | Māma gěi wǒ qián. | Mẹ cho tôi tiền.
+= 饮料 给 你 。 | Yǐnliào gěi nǐ. | Đồ uống cho bạn.
+> 他 给 我 一 本 书 。 | Tā gěi wǒ yì běn shū. | Anh ấy đưa tôi một quyển sách.
+> 老师 给 学生 笔记本 。 | Lǎoshī gěi xuésheng bǐjìběn. | Cô giáo đưa sổ cho học sinh.
+* Làm gì cho ai | A + 给 + B + động từ + … | 给 làm giới từ, 给 + người đứng trước động từ. Tiếng Việt nói “mua cho mẹ”, tiếng Trung nói “cho mẹ mua”.
+= 我 给 妈妈 买 水果 。 | Wǒ gěi māma mǎi shuǐguǒ. | Tôi mua hoa quả cho mẹ.
+= 你 给 我 买 什么 了 ？ | Nǐ gěi wǒ mǎi shénme le? | Bạn mua gì cho tôi rồi?
+> 我 给 爸爸 买 衬衫 。 | Wǒ gěi bàba mǎi chènshān. | Tôi mua áo sơ mi cho bố.
+> 她 给 女儿 买 裤子 。 | Tā gěi nǚ'ér mǎi kùzi. | Cô ấy mua quần cho con gái.
+* Mỗi đồ vật một lượng từ | 件 (áo), 条 (quần), 支 (bút), 本 (sách), 台 (máy tính), 部 (từ điển) | Nói “cái này” cũng cần lượng từ: 这条裤子, 这台电脑.
+= 两 件 衬衫 | liǎng jiàn chènshān | hai chiếc áo sơ mi
+= 一 条 裤子 | yì tiáo kùzi | một chiếc quần
+= 十 支 笔 | shí zhī bǐ | mười cái bút
+> 我 买 一 台 电脑 。 | Wǒ mǎi yì tái diànnǎo. | Tôi mua một chiếc máy tính.
+> 这 条 裤子 很 便宜 。 | Zhè tiáo kùzi hěn piányi. | Chiếc quần này rất rẻ.
+* Rủ, đoán hoặc khuyên với 吧 | Câu + 吧 | Đặt 吧 cuối câu để rủ nhau, khuyên nhẹ hoặc đoán. Câu nghe mềm hơn.
+= 我们 走 吧 ！ | Wǒmen zǒu ba! | Chúng ta đi thôi!
+= 这 是 你 的 书 吧 ？ | Zhè shì nǐ de shū ba? | Đây là sách của bạn nhỉ?
+> 我们 去 喝 咖啡 吧 ！ | Wǒmen qù hē kāfēi ba! | Chúng ta đi uống cà phê đi!
+> 你 买 这 件 衬衫 吧 ！ | Nǐ mǎi zhè jiàn chènshān ba! | Bạn mua chiếc áo sơ mi này đi!
+HỘI THOẠI
+# Hôm nay mua gì | Bạn vừa đi mua sắm về, em gái tò mò hỏi. | Em gái | Người vừa mua sắm
+A: 今天你买什么了？ | Jīntiān nǐ mǎi shénme le? | Hôm nay bạn mua gì rồi?
+~ 今天你卖什么了？ | Jīntiān nǐ mài shénme le? | Hôm nay bạn bán gì rồi? | Mua là 买 (thanh 3).
+~ 今天你什么买了？ | Jīntiān nǐ shénme mǎi le? | (câu sai thứ tự) | 什么 đứng sau động từ 买.
+B: 我买了一件衬衫。 | Wǒ mǎi le yí jiàn chènshān. | Mình đã mua một chiếc áo sơ mi.
+~ 我买了一条衬衫。 | Wǒ mǎi le yì tiáo chènshān. | (sai lượng từ) | Áo dùng 件, quần mới dùng 条.
+~ 我买了一衬衫。 | Wǒ mǎi le yī chènshān. | (câu thiếu từ) | Thiếu lượng từ 件.
+A: 还买了什么？ | Hái mǎi le shénme? | Còn mua gì nữa?
+~ 买了还什么？ | Mǎi le hái shénme? | (câu sai thứ tự) | 还 đứng trước động từ.
+~ 还买了谁？ | Hái mǎi le shéi? | Còn mua ai nữa? | 谁 là ai, hỏi đồ vật dùng 什么.
+B: 还给妈妈买了一条裤子。 | Hái gěi māma mǎi le yì tiáo kùzi. | Còn mua cho mẹ một chiếc quần.
+~ 还买了一条裤子妈妈给。 | Hái mǎi le yì tiáo kùzi māma gěi. | (câu sai thứ tự) | 给 + người đứng trước động từ: 给妈妈买.
+~ 还给妈妈买了一支裤子。 | Hái gěi māma mǎi le yì zhī kùzi. | (sai lượng từ) | 支 dùng cho bút, quần dùng 条.
+A: 那你给我买什么了？ | Nà nǐ gěi wǒ mǎi shénme le? | Thế bạn mua gì cho mình?
+~ 那你买什么给了我？ | Nà nǐ mǎi shénme gěi le wǒ? | (câu sai thứ tự) | Đúng là 给我买什么了.
+~ 哪你给我买什么了？ | Nǎ nǐ gěi wǒ mǎi shénme le? | (câu sai) | “Thế, vậy” là 那 (thanh 4), không phải 哪.
+B: 桌子上的饮料给你吧。 | Zhuōzi shàng de yǐnliào gěi nǐ ba. | Đồ uống trên bàn cho bạn đấy.
+~ 桌子上的饮料给你吗。 | Zhuōzi shàng de yǐnliào gěi nǐ ma. | (câu sai) | 吗 để hỏi. Nói nhẹ nhàng thì dùng 吧.
+~ 上桌子的饮料给你吧。 | Shàng zhuōzi de yǐnliào gěi nǐ ba. | (câu sai thứ tự) | Trên bàn là 桌子上.
+# Mua đồ dùng học tập | Sinh viên vào hiệu sách mua đồ. | Người bán | Sinh viên
+A: 欢迎光临！你要买什么？ | Huānyíng guānglín! Nǐ yào mǎi shénme? | Chào mừng quý khách! Bạn muốn mua gì?
+~ 不客气！你要买什么？ | Bú kèqi! Nǐ yào mǎi shénme? | Đừng khách sáo! Bạn muốn mua gì? | Khách vào cửa hàng thì chào 欢迎光临.
+~ 欢迎光临！你要什么买？ | Huānyíng guānglín! Nǐ yào shénme mǎi? | (câu sai thứ tự) | Đúng là 买什么.
+B: 我要买中文书，还要十支笔。 | Wǒ yào mǎi Zhōngwén shū, hái yào shí zhī bǐ. | Mình muốn mua sách tiếng Trung, còn cần mười cái bút.
+~ 我要买中文书，还要十本笔。 | Wǒ yào mǎi Zhōngwén shū, hái yào shí běn bǐ. | (sai lượng từ) | 本 dùng cho sách, bút dùng 支.
+~ 我要买书中文，还要十支笔。 | Wǒ yào mǎi shū Zhōngwén, hái yào shí zhī bǐ. | (câu sai thứ tự) | Sách tiếng Trung là 中文书.
+A: 这几本书都是中文书。 | Zhè jǐ běn shū dōu shì Zhōngwén shū. | Mấy quyển này đều là sách tiếng Trung.
+~ 这几本书是都中文书。 | Zhè jǐ běn shū shì dōu Zhōngwén shū. | (câu sai thứ tự) | 都 đứng trước 是.
+~ 这几个人都是中文书。 | Zhè jǐ ge rén dōu shì Zhōngwén shū. | Mấy người này đều là sách tiếng Trung. | Sách thì nói 几本书.
+B: 有笔记本吗？ | Yǒu bǐjìběn ma? | Có sổ ghi chép không?
+~ 是笔记本吗？ | Shì bǐjìběn ma? | Là sổ ghi chép à? | Hỏi cửa hàng có không thì dùng 有.
+~ 笔记本有几岁？ | Bǐjìběn yǒu jǐ suì? | (câu sai) | 几岁 để hỏi tuổi.
+A: 有，笔记本和笔在那儿。 | Yǒu, bǐjìběn hé bǐ zài nàr. | Có, sổ và bút ở kia.
+~ 有，笔记本喝笔在那儿。 | Yǒu, bǐjìběn hē bǐ zài nàr. | Có, sổ uống bút ở kia. | “Và” là 和 (hé), 喝 (hē) là uống.
+~ 有，笔记本和笔在哪儿。 | Yǒu, bǐjìběn hé bǐ zài nǎr. | Có, sổ và bút ở đâu. | Ở kia là 那儿 (thanh 4).
+B: 谢谢！一共多少钱？ | Xièxie! Yígòng duōshǎo qián? | Cảm ơn! Tổng cộng bao nhiêu tiền?
+~ 谢谢！一共多少岁？ | Xièxie! Yígòng duōshǎo suì? | (câu sai) | Hỏi tiền là 多少钱.
+~ 谢谢！多少钱一共？ | Xièxie! Duōshǎo qián yígòng? | (câu sai thứ tự) | 一共 đứng đầu.
+# Mua máy tính | Hai bạn đi xem kim từ điển và máy tính. | Mã Đinh | Vương Hoa
+A: 我想买电子词典和电脑。 | Wǒ xiǎng mǎi diànzǐ cídiǎn hé diànnǎo. | Mình muốn mua kim từ điển và máy tính.
+~ 我买想电子词典和电脑。 | Wǒ mǎi xiǎng diànzǐ cídiǎn hé diànnǎo. | (câu sai thứ tự) | 想 đứng trước động từ.
+~ 我想喝电子词典和电脑。 | Wǒ xiǎng hē diànzǐ cídiǎn hé diànnǎo. | Mình muốn uống kim từ điển và máy tính. | Mua là 买.
+B: 这部电子词典七百八十块钱。 | Zhè bù diànzǐ cídiǎn qībǎi bāshí kuài qián. | Chiếc kim từ điển này bảy trăm tám mươi đồng.
+~ 这条电子词典七百八十块钱。 | Zhè tiáo diànzǐ cídiǎn qībǎi bāshí kuài qián. | (sai lượng từ) | 条 dùng cho thứ dài như quần. Từ điển điện tử dùng 部.
+~ 这部电子词典七百八十岁。 | Zhè bù diànzǐ cídiǎn qībǎi bāshí suì. | Chiếc kim từ điển này bảy trăm tám mươi tuổi. | Tiền dùng 块钱.
+A: 这台电脑多少钱？ | Zhè tái diànnǎo duōshǎo qián? | Chiếc máy tính này bao nhiêu tiền?
+~ 这件电脑多少钱？ | Zhè jiàn diànnǎo duōshǎo qián? | (sai lượng từ) | 件 dùng cho áo, máy tính dùng 台.
+~ 这台电脑几岁？ | Zhè tái diànnǎo jǐ suì? | Chiếc máy tính này mấy tuổi? | Hỏi giá là 多少钱.
+B: 九百块钱，不太贵。 | Jiǔbǎi kuài qián, bú tài guì. | Chín trăm đồng, không đắt lắm.
+~ 九百块钱，太不贵。 | Jiǔbǎi kuài qián, tài bú guì. | (câu sai thứ tự) | Không đắt lắm là 不太贵.
+~ 九百块钱，不太忙。 | Jiǔbǎi kuài qián, bú tài máng. | Chín trăm đồng, không bận lắm. | Nói giá thì dùng 贵 hoặc 便宜.
+A: 好，我买！一共多少钱？ | Hǎo, wǒ mǎi! Yígòng duōshǎo qián? | Được, mình mua! Tổng cộng bao nhiêu tiền?
+~ 好，我卖！一共多少钱？ | Hǎo, wǒ mài! Yígòng duōshǎo qián? | Được, mình bán! Tổng cộng bao nhiêu tiền? | Mua là 买 (mǎi).
+~ 好，我买！一共几个钱？ | Hǎo, wǒ mǎi! Yígòng jǐ ge qián? | (câu sai) | Hỏi tiền là 多少钱.
+B: 一共一千六百八十块钱。 | Yígòng yìqiān liùbǎi bāshí kuài qián. | Tổng cộng một nghìn sáu trăm tám mươi đồng.
+~ 一共一百六十八块钱。 | Yígòng yìbǎi liùshíbā kuài qián. | Tổng cộng một trăm sáu mươi tám đồng. | 780 cộng 900 là 1680.
+~ 一共一万六千块钱。 | Yígòng yíwàn liùqiān kuài qián. | Tổng cộng mười sáu nghìn đồng. | 780 cộng 900 là 1680: 一千六百八十.
+` },
+{ id: 'ngay-thang', nguon: 'Bài 11 + 12', text: `
+BÀI: Ngày tháng, chỗ ở, nghe nói đọc viết
+TỪ
+今天 | jīntiān | hôm nay | 今天是几号？ | Jīntiān shì jǐ hào? | Hôm nay là ngày mấy? | Danh từ | kim thiên | 今 “nay” + 天 “ngày”.
+明天 | míngtiān | ngày mai | 明天我再来。 | Míngtiān wǒ zài lái. | Ngày mai tôi lại đến. | Danh từ | minh thiên | 明 = 日 + 月. Hết mặt trời lại đến mặt trăng là sang ngày mai.
+昨天 | zuótiān | hôm qua | 昨天他喝酒了。 | Zuótiān tā hē jiǔ le. | Hôm qua anh ấy uống rượu. | Danh từ | tạc thiên | 昨 có bộ 日 (Nhật, ngày).
+两天 | liǎng tiān | hai ngày (khoảng thời gian) | 我去上海两天。 | Wǒ qù Shànghǎi liǎng tiān. | Tôi đi Thượng Hải hai ngày. | Cụm từ | lưỡng thiên | Số + 天 chỉ khoảng thời gian, không cần lượng từ.
+月 | yuè | tháng, mặt trăng | 十二月 | shí'èr yuè | tháng mười hai | Danh từ | nguyệt | Hình trăng khuyết.
+下个月 | xià ge yuè | tháng sau | 下个月我去中国。 | Xià ge yuè wǒ qù Zhōngguó. | Tháng sau tôi đi Trung Quốc. | Danh từ | hạ cá nguyệt | 下 “kế tiếp” + 个 + 月.
+号 | hào | số, ngày (khi nói) | 他的房间几号？ | Tā de fángjiān jǐ hào? | Phòng của anh ấy số mấy? | Danh từ | hiệu | Nói thì dùng 号, viết thì dùng 日. Khác thanh với 好 (hǎo).
+房间 | fángjiān | phòng | 她在房间等我。 | Tā zài fángjiān děng wǒ. | Cô ấy đợi tôi ở phòng. | Danh từ | phòng gian | 户 (cánh cửa) + 方 gợi âm fang. Nắng (日) lọt qua cửa (门) là 间.
+层 | céng | tầng | 我的房间在五层。 | Wǒ de fángjiān zài wǔ céng. | Phòng của tôi ở tầng năm. | Lượng từ | tầng | Tầng hai là 二层 vì là số thứ tự.
+在 | zài | ở, tại; đang | 你在房间做什么？ | Nǐ zài fángjiān zuò shénme? | Bạn làm gì trong phòng? | Giới từ, động từ | tại | Đứng trên đất (土) là đang ở đó.
+上海 | Shànghǎi | Thượng Hải | 我在上海认识了他。 | Wǒ zài Shànghǎi rènshi le tā. | Tôi quen anh ấy ở Thượng Hải. | Tên riêng | thượng hải | 上 “trên” + 海 “biển”.
+好朋友 | hǎo péngyou | bạn thân | 她是我的好朋友。 | Tā shì wǒ de hǎo péngyou. | Cô ấy là bạn thân của tôi. | Danh từ | hảo bằng hữu | 朋 gồm hai chữ 月 đứng cạnh nhau như đôi bạn.
+马丁 | Mǎdīng | Mã Đinh (tên người) | 马丁想买电脑。 | Mǎdīng xiǎng mǎi diànnǎo. | Mã Đinh muốn mua máy tính. | Tên riêng | mã đinh | Phiên âm của tên Martin.
+这个 | zhè ge | cái này | 我还买这个。 | Wǒ hái mǎi zhè ge. | Tôi còn mua cái này. | Đại từ | giá cá | 这 + lượng từ 个.
+那个 | nà ge | cái kia | 那个多少钱？ | Nà ge duōshǎo qián? | Cái kia bao nhiêu tiền? | Đại từ | na cá | 那 + lượng từ 个.
+说 | shuō | nói | 你说中文吗？ | Nǐ shuō Zhōngwén ma? | Bạn nói tiếng Trung không? | Động từ | thuyết | Có bộ 讠 (Ngôn, lời nói).
+听 | tīng | nghe | 请听老师说。 | Qǐng tīng lǎoshī shuō. | Hãy nghe cô giáo nói. | Động từ | thính | Chữ giản thể lại có 口 (miệng), nhớ là nghe người ta nói.
+读 | dú | đọc | 我们读课文。 | Wǒmen dú kèwén. | Chúng tôi đọc bài khóa. | Động từ | độc | 讠 (lời nói) + 卖. Đọc thì phải thành lời.
+写 | xiě | viết | 你写你的名字吧。 | Nǐ xiě nǐ de míngzi ba. | Bạn viết tên của bạn đi. | Động từ | tả | Nắp 冖 ở trên, 与 ở dưới.
+一遍 | yí biàn | một lượt (từ đầu đến cuối) | 请你再说一遍。 | Qǐng nǐ zài shuō yí biàn. | Mời bạn nói lại một lượt. | Cụm từ | nhất biến | 遍 là thanh 4 nên 一 đọc thành yí.
+NGỮ PHÁP
+* Ai ở đâu làm gì | Chủ ngữ + 在 + địa điểm + động từ | Địa điểm đứng trước động từ, ngược với tiếng Việt “làm việc ở ngân hàng”.
+= 你 在 哪儿 学 中文 ？ | Nǐ zài nǎr xué Zhōngwén? | Bạn học tiếng Trung ở đâu?
+= 我 在 中国 学习 中文 。 | Wǒ zài Zhōngguó xuéxí Zhōngwén. | Tôi học tiếng Trung ở Trung Quốc.
+= 我 在 上海 认识 了 他 。 | Wǒ zài Shànghǎi rènshi le tā. | Tôi quen anh ấy ở Thượng Hải.
+> 他 在 银行 工作 。 | Tā zài yínháng gōngzuò. | Anh ấy làm việc ở ngân hàng.
+> 你 在 房间 做 什么 ？ | Nǐ zài fángjiān zuò shénme? | Bạn làm gì trong phòng?
+> 她 在 房间 等 我 。 | Tā zài fángjiān děng wǒ. | Cô ấy đợi tôi ở phòng.
+* Nói ngày tháng | … 年 + … 月 + … 号 / 日 | Thứ tự từ lớn đến nhỏ, ngược với tiếng Việt. Khi nói dùng 号, khi viết dùng 日.
+= 今天 是 十二 月 二十五 号 。 | Jīntiān shì shí'èr yuè èrshíwǔ hào. | Hôm nay là ngày 25 tháng 12.
+= 今天 是 几 月 几 号 ？ | Jīntiān shì jǐ yuè jǐ hào? | Hôm nay là ngày mấy tháng mấy?
+> 明天 是 五 月 十 号 。 | Míngtiān shì wǔ yuè shí hào. | Ngày mai là ngày 10 tháng 5.
+> 昨天 是 几 号 ？ | Zuótiān shì jǐ hào? | Hôm qua là ngày mấy?
+* Nhờ làm lại một lượt | 请 + người + 再 + động từ + 一遍 | Dùng khi muốn nghe lại, đọc lại từ đầu đến cuối.
+= 请 你 再 说 一遍 。 | Qǐng nǐ zài shuō yí biàn. | Mời bạn nói lại một lượt.
+= 我 再 听 一遍 。 | Wǒ zài tīng yí biàn. | Tôi nghe lại một lượt.
+> 请 您 再 读 一遍 。 | Qǐng nín zài dú yí biàn. | Xin cô đọc lại một lượt.
+> 我 再 写 一遍 。 | Wǒ zài xiě yí biàn. | Tôi viết lại một lượt.
+HỘI THOẠI
+# Trong lớp học | Bạn chưa nghe rõ nên nhờ cô nói lại. | Học sinh | Cô giáo
+A: 老师，请您再说一遍。 | Lǎoshī, qǐng nín zài shuō yí biàn. | Thưa cô, xin cô nói lại một lượt.
+~ 老师，请您说再一遍。 | Lǎoshī, qǐng nín shuō zài yí biàn. | (câu sai thứ tự) | 再 đứng trước động từ 说.
+~ 老师，请您在说一遍。 | Lǎoshī, qǐng nín zài shuō yí biàn. | (dùng sai chữ) | “Lại” là 再. 在 là ở, đang.
+B: 好，请听。 | Hǎo, qǐng tīng. | Được, em nghe nhé.
+~ 好，请喝。 | Hǎo, qǐng hē. | Được, mời uống. | Nghe là 听, 喝 là uống.
+~ 好，听请。 | Hǎo, tīng qǐng. | (câu sai thứ tự) | 请 đứng trước động từ.
+A: 谢谢老师！我读课文吗？ | Xièxie lǎoshī! Wǒ dú kèwén ma? | Em cảm ơn cô! Em đọc bài khóa ạ?
+~ 谢谢老师！我吃课文吗？ | Xièxie lǎoshī! Wǒ chī kèwén ma? | Em cảm ơn cô! Em ăn bài khóa ạ? | Đọc là 读.
+~ 谢谢老师！我课文读吗？ | Xièxie lǎoshī! Wǒ kèwén dú ma? | (câu sai thứ tự) | Động từ đứng trước 课文.
+B: 对，读两遍，写一遍。 | Duì, dú liǎng biàn, xiě yí biàn. | Đúng, đọc hai lượt, viết một lượt.
+~ 对，读二遍，写一遍。 | Duì, dú èr biàn, xiě yí biàn. | (câu sai) | Trước lượng từ dùng 两.
+~ 错，读两遍，写一遍。 | Cuò, dú liǎng biàn, xiě yí biàn. | Sai, đọc hai lượt, viết một lượt. | Em ấy hỏi đúng rồi nên cô đáp 对.
+A: 我写好了。 | Wǒ xiě hǎo le. | Em viết xong rồi ạ.
+~ 我写号了。 | Wǒ xiě hào le. | (dùng sai chữ) | Xong là 好 (hǎo), 号 (hào) là số, ngày.
+~ 我好写了。 | Wǒ hǎo xiě le. | (câu sai thứ tự) | Động từ + 好 là làm xong: 写好了.
+B: 很好！明天见！ | Hěn hǎo! Míngtiān jiàn! | Rất tốt! Mai gặp nhé!
+~ 很好！昨天见！ | Hěn hǎo! Zuótiān jiàn! | Rất tốt! Hôm qua gặp nhé! | Hẹn gặp lần tới thì nói 明天.
+~ 很贵！明天见！ | Hěn guì! Míngtiān jiàn! | Đắt quá! Mai gặp nhé! | Khen thì nói 很好.
+# Hẹn đi Thượng Hải | Hai bạn thân hẹn nhau đi chơi tháng sau. | Linh | Bạn thân
+A: 今天是几号？ | Jīntiān shì jǐ hào? | Hôm nay là ngày mấy?
+~ 今天是几岁？ | Jīntiān shì jǐ suì? | Hôm nay là mấy tuổi? | Hỏi ngày dùng 几号.
+~ 今天几是号？ | Jīntiān jǐ shì hào? | (câu sai thứ tự) | Đúng là 是几号.
+B: 今天是十二月二十五号。 | Jīntiān shì shí'èr yuè èrshíwǔ hào. | Hôm nay là ngày 25 tháng 12.
+~ 今天是二十五号十二月。 | Jīntiān shì èrshíwǔ hào shí'èr yuè. | (câu sai thứ tự) | Tháng đứng trước ngày.
+~ 今天是十二月二十五岁。 | Jīntiān shì shí'èr yuè èrshíwǔ suì. | (câu sai) | Ngày là 号, 岁 là tuổi.
+A: 下个月你想去上海吗？ | Xià ge yuè nǐ xiǎng qù Shànghǎi ma? | Tháng sau bạn muốn đi Thượng Hải không?
+~ 下个月你想上海去吗？ | Xià ge yuè nǐ xiǎng Shànghǎi qù ma? | (câu sai thứ tự) | 去 đứng trước địa điểm.
+~ 去年你想去上海吗？ | Qùnián nǐ xiǎng qù Shànghǎi ma? | Năm ngoái bạn muốn đi Thượng Hải không? | Đang hẹn việc sắp tới nên dùng 下个月.
+B: 想！我好朋友在上海工作。 | Xiǎng! Wǒ hǎo péngyou zài Shànghǎi gōngzuò. | Muốn chứ! Bạn thân của mình làm việc ở Thượng Hải.
+~ 想！我好朋友工作在上海。 | Xiǎng! Wǒ hǎo péngyou gōngzuò zài Shànghǎi. | (câu sai thứ tự) | Địa điểm đứng trước động từ: 在上海工作.
+~ 想！我好朋友再上海工作。 | Xiǎng! Wǒ hǎo péngyou zài Shànghǎi gōngzuò. | (dùng sai chữ) | “Ở” là 在, không phải 再.
+A: 太好了！我们去两天吧！ | Tài hǎo le! Wǒmen qù liǎng tiān ba! | Tuyệt quá! Mình đi hai ngày nhé!
+~ 太好了！我们去二天吧！ | Tài hǎo le! Wǒmen qù èr tiān ba! | (câu sai) | Khoảng thời gian hai ngày là 两天.
+~ 太好了！我们去两个天吧！ | Tài hǎo le! Wǒmen qù liǎng ge tiān ba! | (câu thừa từ) | 天 không cần lượng từ 个.
+B: 好，明天我们买东西吧！ | Hǎo, míngtiān wǒmen mǎi dōngxi ba! | Được, ngày mai mình đi mua đồ đi!
+~ 好，昨天我们买东西吧！ | Hǎo, zuótiān wǒmen mǎi dōngxi ba! | Được, hôm qua mình đi mua đồ đi! | Rủ làm việc sắp tới thì nói 明天.
+~ 好，明天我们卖东西吧！ | Hǎo, míngtiān wǒmen mài dōngxi ba! | Được, ngày mai mình đi bán đồ đi! | Mua là 买 (thanh 3).
+# Tìm phòng của Mã Đinh | Bạn đến ký túc xá tìm Mã Đinh, hỏi người ở đó. | Khách | Người ở ký túc xá
+A: 请问，马丁的房间几号？ | Qǐngwèn, Mǎdīng de fángjiān jǐ hào? | Xin hỏi, phòng của Mã Đinh số mấy?
+~ 请问，马丁的房间几岁？ | Qǐngwèn, Mǎdīng de fángjiān jǐ suì? | Xin hỏi, phòng của Mã Đinh mấy tuổi? | Số phòng dùng 号.
+~ 请问，房间的马丁几号？ | Qǐngwèn, fángjiān de Mǎdīng jǐ hào? | (câu sai thứ tự) | Người sở hữu đứng trước 的: 马丁的房间.
+B: 五号，在二层。 | Wǔ hào, zài èr céng. | Số năm, ở tầng hai.
+~ 五号，在两层。 | Wǔ hào, zài liǎng céng. | Số năm, ở hai tầng. | Tầng hai là số thứ tự nên dùng 二.
+~ 五好，在二层。 | Wǔ hǎo, zài èr céng. | (dùng sai chữ) | Số là 号 (hào), 好 (hǎo) là tốt.
+A: 他在房间吗？ | Tā zài fángjiān ma? | Anh ấy có ở phòng không?
+~ 他是房间吗？ | Tā shì fángjiān ma? | Anh ấy là phòng à? | Ở đâu thì dùng 在.
+~ 他房间在吗？ | Tā fángjiān zài ma? | (câu sai thứ tự) | 在 đứng trước địa điểm.
+B: 在，他在房间听课文。 | Zài, tā zài fángjiān tīng kèwén. | Có, anh ấy đang ở phòng nghe bài khóa.
+~ 在，他听课文在房间。 | Zài, tā tīng kèwén zài fángjiān. | (câu sai thứ tự) | Địa điểm đứng trước động từ.
+~ 在，他在房间喝课文。 | Zài, tā zài fángjiān hē kèwén. | Có, anh ấy ở phòng uống bài khóa. | Nghe là 听.
+A: 这个是你的吗？ | Zhè ge shì nǐ de ma? | Cái này là của bạn à?
+~ 这个是你吗？ | Zhè ge shì nǐ ma? | Cái này là bạn à? | “Của bạn” là 你的.
+~ 个这是你的吗？ | Gè zhè shì nǐ de ma? | (câu sai thứ tự) | Đúng là 这个.
+B: 不是，那个是我的。 | Bú shì, nà ge shì wǒ de. | Không phải, cái kia mới là của tôi.
+~ 不是，哪个是我的。 | Bú shì, nǎ ge shì wǒ de. | Không phải, cái nào là của tôi. | Cái kia là 那个 (thanh 4).
+~ 不要，那个是我的。 | Bú yào, nà ge shì wǒ de. | Không cần, cái kia là của tôi. | “Không phải” là 不是.
+` },
 ];

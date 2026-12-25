@@ -316,7 +316,7 @@ function optPin(w) {
   for (const x of pool(w).sort((a, b) => Math.abs(hans(a.h).length - n) - Math.abs(hans(b.h).length - n))) if (out.length < 3 && !c.includes(norm(x.p)) && !out.includes(x.p)) out.push(x.p);
   return out.map(x => /^\p{Lu}/u.test(w.p) ? x : x.toLowerCase());
 }
-const SYN = ['你 您', '他 她', '他们 她们', '二 两', '元 块', '日 号', '汉语 中文', '学 学习', '越南语 越南文', '爸妈 父母', '多大 多少岁 多大年纪', '这 这是', '那 那是', '哪 哪儿', '呢 你呢', '本 一本书', '一本书 两本书', '做 当 工作', '去 走', '好 好吃 好喝', '请 请问 问', '多少 几', '想 要', '准备好了 准备好了吗', '很 挺…的', '高 大', '矮 小'].map(s => s.split(' '));
+const SYN = ['你 您', '他 她', '他们 她们', '二 两', '元 块', '日 号', '天 两天', '月 下个月', '百 一百', '两 两天', '电子 词典', '欢迎 欢迎光临', '斤 公斤', '酒 啤酒', '书 一本书 本 两本书', '东西 东西南北', '还 再', '台 部', '件 条', '说 问', '汉语 中文', '学 学习', '越南语 越南文', '爸妈 父母', '多大 多少岁 多大年纪', '这 这是 这个', '那 那是 那个', '哪 哪儿', '呢 你呢', '一本书 两本书', '做 当 工作', '去 走', '好 好吃 好喝', '请 请问 问', '多少 几', '想 要', '准备好了 准备好了吗', '很 挺…的', '高 大', '矮 小'].map(s => s.split(' '));
 const same = (a, b) => SYN.some(g => g.includes(a) && g.includes(b));
 const optMean = w => uniq(pool(w).filter(x => x.ng !== w.ng && !same(x.h, w.h)).map(x => x.ng)).slice(0, 3);
 const optHan = (w, ps) => pool(w).filter(x => x.ng !== w.ng && !same(x.h, w.h) && (!ps || norm(x.p) !== norm(w.p))).map(x => x.h).slice(0, 3);
